@@ -2,7 +2,7 @@
 
 **Founder of Apeek & ApeekFlow**
 
-I've spent ~15 years going from sysadmin and DevOps architect to leading product teams and founding companies. Now I build products and write about agentic engineering and AI-native development.
+Former engineer, current founder. I build products and write honestly about what it takes to ship software when the tools are changing faster than the playbooks.
 
 ## Current Projects
 
@@ -14,6 +14,10 @@ I've spent ~15 years going from sysadmin and DevOps architect to leading product
 
 - **[apeekspace](https://github.com/apeekdev/apeekspace)** — Modular corporate workspace that pulls a company's internal tooling into one product: people & org, learning, 360° assessments, knowledge base, surveys, benefits, and an OpenAI-powered assistant scoped to workspace data. React 18 + Vite + Tailwind on the front, Express + Prisma + PostgreSQL on the back, multi-tenant TypeScript monorepo (pnpm + Turborepo).
 - **[verborra](https://github.com/dbknv/verborra)** — Push-to-talk voice-to-Markdown for macOS: global hotkey → live waveform → OpenAI transcription → LLM-formatted output, inserted into any app. Swift / SwiftUI / AppKit, with switchable system prompts, vocabulary support, and multi-language input/output.
+
+### Platforms
+
+- **[apeekflow](https://github.com/apeekdev/apeekflow)** — Open-source, self-hostable low-code platform for internal tools, admin panels and dashboards. Visual builder with 90+ components, connectors for SQL/NoSQL/REST/GraphQL/SaaS, RBAC, multi-tenant workspaces, embeddable SDK. React + Spring (Java 17) + Node.js plugin runtime, MongoDB + Redis, Docker-first. AGPLv3.
 
 
 

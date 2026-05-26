@@ -1,7 +1,5 @@
 # Hi, I'm Denis 👋
 
-**Founder of Apeek & ApeekFlow**
-
 Former engineer, current founder. I build products and write honestly about what it takes to ship software when the tools are changing faster than the playbooks.
 
 ## Current Projects

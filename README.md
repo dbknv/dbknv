@@ -1,23 +1,17 @@
 # Hi, I'm Denis 👋
 
-Former engineer, current founder. I build products and write honestly about what it takes to ship software when the tools are changing faster than the playbooks.
+Serial founder, CTO and tech lead. I build products and write honestly about what it takes to ship software when the tools are changing faster than the playbooks.
 
 ## Current Projects
 
-### The Pipeline
+- **[Mangal](https://github.com/braio-ai/mangal-monorepo)** — One control room for AI coding agents. Teams now run Claude Code, Codex, Cursor and others side by side, each in its own terminal or app, and keeping track of them eats the time they were supposed to save. Mangal runs all of them on your own machine behind one interface you can reach from desktop, web or phone, so you can start work, check progress and unblock an agent from wherever you are.
+- **[Verborra](https://github.com/braio-ai/verborra)** — Talk instead of type on a Mac. Hold a hotkey, say what you mean, and clean, formatted text appears in whatever app you are in: email, chat, docs, a prompt for an AI agent. Built for people who think faster than they type and are tired of fixing raw dictation. Your recordings are never stored.
+- **[apeekspace](https://github.com/apeekdev/apeekspace)** — The internal workspace a company would otherwise assemble from five or six tools. Employee directory, onboarding and training, knowledge base, surveys, 360° reviews, development plans and benefits live in one place, with an AI assistant that answers employees' questions from the company's own content. Self-hosted, so HR and people data stay inside the company.
+- **[apeekflow](https://github.com/apeekdev/apeekflow)** — Build the internal tools every company needs, such as admin panels, dashboards and back-office apps, without writing each one from scratch. Assemble screens from ready-made components, connect them to your existing databases and services, and control who can see and change what. Open source and self-hosted, so you own the tools and the data, with no per-seat fees.
 
-- **[apeek-kit](https://github.com/apeekdev/apeek-kit)** — End-to-end pipeline for Claude Code: `specify → plan → tasks → implement → verify → fix`. Ships a modular constitution (40 atomic blocks across 8 categories), manual slash commands, a chat orchestrator, and a headless mode for CI. The toolchain everything below is built with.
+### Toolchain
 
-### Built with apeek-kit
-
-- **[apeekspace](https://github.com/apeekdev/apeekspace)** — Modular corporate workspace that pulls a company's internal tooling into one product: people & org, learning, 360° assessments, knowledge base, surveys, benefits, and an OpenAI-powered assistant scoped to workspace data. React 18 + Vite + Tailwind on the front, Express + Prisma + PostgreSQL on the back, multi-tenant TypeScript monorepo (pnpm + Turborepo).
-- **[verborra](https://github.com/dbknv/verborra)** — Push-to-talk voice-to-Markdown for macOS: global hotkey → live waveform → OpenAI transcription → LLM-formatted output, inserted into any app. Swift / SwiftUI / AppKit, with switchable system prompts, vocabulary support, and multi-language input/output.
-
-### Platforms
-
-- **[apeekflow](https://github.com/apeekdev/apeekflow)** — Open-source, self-hostable low-code platform for internal tools, admin panels and dashboards. Visual builder with 90+ components, connectors for SQL/NoSQL/REST/GraphQL/SaaS, RBAC, multi-tenant workspaces, embeddable SDK. React + Spring (Java 17) + Node.js plugin runtime, MongoDB + Redis, Docker-first. AGPLv3.
-
-
+- **[apeek-kit](https://github.com/apeekdev/apeek-kit)** — The process I use to ship software with AI agents. It turns a feature idea into a spec, a plan, tasks, code, and a check that the result matches the spec, so the agent's output stays predictable and reviewable instead of a one-off chat. Works interactively in Claude Code or unattended in CI.
 
 ## Connect
 
